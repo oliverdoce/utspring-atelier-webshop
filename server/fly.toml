@@ -1,0 +1,41 @@
+# fly.toml app configuration file for Utspring Atelier marketplace backend
+#
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
+#
+
+app = 'utspring-atelier-api'
+primary_region = 'arn' # Stockholm, Sweden - closest to your market
+
+[build]
+  # Fly.io will automatically detect and use the Dockerfile
+
+[env]
+  NODE_ENV = "production"
+  PORT = "8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = 'stop'  # Auto-stop when idle to save costs
+  auto_start_machines = true   # Auto-start on request
+  min_machines_running = 0     # Set to 0 to minimize costs (will sleep when idle)
+  processes = ['app']
+
+  # Health check configuration
+  [http_service.concurrency]
+    type = "connections"
+    hard_limit = 25
+    soft_limit = 20
+
+  [[http_service.checks]]
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "10s"
+    method = "GET"
+    path = "/api/health"
+
+# VM configuration - using smallest size to stay in free allowance
+[[vm]]
+  memory = '256mb'  # Smallest size
+  cpu_kind = 'shared'
+  cpus = 1

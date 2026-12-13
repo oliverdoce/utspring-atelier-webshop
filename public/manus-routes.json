@@ -1,0 +1,76 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Utspring Atelier"
+    },
+    {
+      "path": "/search",
+      "title": "Studentmössor"
+    },
+    {
+      "path": "/product/:id",
+      "title": "Produkt"
+    },
+    {
+      "path": "/cart",
+      "title": "Kasse"
+    },
+    {
+      "path": "/favorites",
+      "title": "Favoriter"
+    },
+    {
+      "path": "/checkout",
+      "title": "Kassa"
+    },
+    {
+      "path": "/account",
+      "title": "Mitt konto"
+    },
+    {
+      "path": "/login",
+      "title": "Logga in"
+    },
+    {
+      "path": "/register",
+      "title": "Skapa konto"
+    },
+    {
+      "path": "/order-confirmation/:orderId",
+      "title": "Orderbekräftelse"
+    },
+    {
+      "path": "/about",
+      "title": "Så fungerar det"
+    },
+    {
+      "path": "/contact",
+      "title": "Kontakta oss"
+    },
+    {
+      "path": "/shipping",
+      "title": "Leverans & storlek"
+    },
+    {
+      "path": "/returns",
+      "title": "Byten & returer"
+    },
+    {
+      "path": "/privacy",
+      "title": "Integritet"
+    },
+    {
+      "path": "/terms",
+      "title": "Villkor"
+    },
+    {
+      "path": "/faq",
+      "title": "Vanliga frågor"
+    },
+    {
+      "path": "/forgot-password",
+      "title": "Återställ lösenord"
+    }
+  ]
+}
